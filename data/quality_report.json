@@ -1,0 +1,339 @@
+{
+  "note": "Empty original reference answers preserved without modification. Line numbers are one-based within the uncompressed JSONL file.",
+  "empty_reference_answers": {
+    "train": {
+      "count": 52,
+      "records": [
+        {
+          "line": 3805,
+          "id": 3804,
+          "video": "RoadAccidents140_x264.mp4",
+          "task": "atomic_actions"
+        },
+        {
+          "line": 3806,
+          "id": 3805,
+          "video": "RoadAccidents140_x264.mp4",
+          "task": "micro_interactions"
+        },
+        {
+          "line": 11131,
+          "id": 11139,
+          "video": "Normal_Videos577_x264.mp4",
+          "task": "atomic_actions"
+        },
+        {
+          "line": 11132,
+          "id": 11140,
+          "video": "Normal_Videos577_x264.mp4",
+          "task": "micro_interactions"
+        },
+        {
+          "line": 12139,
+          "id": 12147,
+          "video": "Normal_Videos708_x264.mp4",
+          "task": "atomic_actions"
+        },
+        {
+          "line": 12140,
+          "id": 12148,
+          "video": "Normal_Videos708_x264.mp4",
+          "task": "micro_interactions"
+        },
+        {
+          "line": 12148,
+          "id": 12156,
+          "video": "Normal_Videos709_x264.mp4",
+          "task": "atomic_actions"
+        },
+        {
+          "line": 12149,
+          "id": 12157,
+          "video": "Normal_Videos709_x264.mp4",
+          "task": "micro_interactions"
+        },
+        {
+          "line": 12527,
+          "id": 12535,
+          "video": "Normal_Videos759_x264.mp4",
+          "task": "micro_interactions"
+        },
+        {
+          "line": 19637,
+          "id": 19672,
+          "video": "Taken.Extended.Cut.2008__#01-09-52_01-10-19_label_B1-0-0.mp4",
+          "task": "micro_interactions"
+        },
+        {
+          "line": 20986,
+          "id": 21021,
+          "video": "v=0N3BKmDiKmc__#00-03-00_00-04-09_label_B6-0-0.mp4",
+          "task": "atomic_actions"
+        },
+        {
+          "line": 20987,
+          "id": 21022,
+          "video": "v=0N3BKmDiKmc__#00-03-00_00-04-09_label_B6-0-0.mp4",
+          "task": "micro_interactions"
+        },
+        {
+          "line": 21103,
+          "id": 21138,
+          "video": "v=0qtIjyt-7wg__#00-03-00_00-03-55_label_B6-0-0.mp4",
+          "task": "atomic_actions"
+        },
+        {
+          "line": 21104,
+          "id": 21139,
+          "video": "v=0qtIjyt-7wg__#00-03-00_00-03-55_label_B6-0-0.mp4",
+          "task": "micro_interactions"
+        },
+        {
+          "line": 23758,
+          "id": 23802,
+          "video": "v=GqMh_HBNWZE__#00-04-10_00-06-09_label_B6-0-0.mp4",
+          "task": "atomic_actions"
+        },
+        {
+          "line": 23759,
+          "id": 23803,
+          "video": "v=GqMh_HBNWZE__#00-04-10_00-06-09_label_B6-0-0.mp4",
+          "task": "micro_interactions"
+        },
+        {
+          "line": 23857,
+          "id": 23901,
+          "video": "v=HSisjzLESak__#00-05-20_00-06-20_label_B6-0-0.mp4",
+          "task": "atomic_actions"
+        },
+        {
+          "line": 23858,
+          "id": 23902,
+          "video": "v=HSisjzLESak__#00-05-20_00-06-20_label_B6-0-0.mp4",
+          "task": "micro_interactions"
+        },
+        {
+          "line": 27205,
+          "id": 27258,
+          "video": "v=hxyhulJYz5I__#00-04-19_00-06-00_label_B6-0-0.mp4",
+          "task": "atomic_actions"
+        },
+        {
+          "line": 27206,
+          "id": 27259,
+          "video": "v=hxyhulJYz5I__#00-04-19_00-06-00_label_B6-0-0.mp4",
+          "task": "micro_interactions"
+        },
+        {
+          "line": 27610,
+          "id": 27663,
+          "video": "v=k7R_Qo-BiAw__#00-06-10_00-07-19_label_B6-0-0.mp4",
+          "task": "atomic_actions"
+        },
+        {
+          "line": 27611,
+          "id": 27664,
+          "video": "v=k7R_Qo-BiAw__#00-06-10_00-07-19_label_B6-0-0.mp4",
+          "task": "micro_interactions"
+        },
+        {
+          "line": 28582,
+          "id": 28635,
+          "video": "v=qmsQ-obL1Z4__#00-18-55_00-21-52_label_B6-0-0.mp4",
+          "task": "atomic_actions"
+        },
+        {
+          "line": 28583,
+          "id": 28636,
+          "video": "v=qmsQ-obL1Z4__#00-18-55_00-21-52_label_B6-0-0.mp4",
+          "task": "micro_interactions"
+        },
+        {
+          "line": 29482,
+          "id": 29535,
+          "video": "v=uBXprlsmd18__#00-04-10_00-06-09_label_B6-0-0.mp4",
+          "task": "atomic_actions"
+        },
+        {
+          "line": 29483,
+          "id": 29536,
+          "video": "v=uBXprlsmd18__#00-04-10_00-06-09_label_B6-0-0.mp4",
+          "task": "micro_interactions"
+        },
+        {
+          "line": 39049,
+          "id": 39102,
+          "video": "Your.Name.2016__#00-11-00_00-15-08_label_A.mp4",
+          "task": "atomic_actions"
+        },
+        {
+          "line": 39050,
+          "id": 39103,
+          "video": "Your.Name.2016__#00-11-00_00-15-08_label_A.mp4",
+          "task": "micro_interactions"
+        },
+        {
+          "line": 41605,
+          "id": 41658,
+          "video": "v=H7qUxVLMmYk__#1_label_A.mp4",
+          "task": "atomic_actions"
+        },
+        {
+          "line": 41606,
+          "id": 41659,
+          "video": "v=H7qUxVLMmYk__#1_label_A.mp4",
+          "task": "micro_interactions"
+        },
+        {
+          "line": 44287,
+          "id": 44340,
+          "video": "v=_UFEMMxxxH4__#1_label_A.mp4",
+          "task": "atomic_actions"
+        },
+        {
+          "line": 44288,
+          "id": 44341,
+          "video": "v=_UFEMMxxxH4__#1_label_A.mp4",
+          "task": "micro_interactions"
+        },
+        {
+          "line": 44917,
+          "id": 44970,
+          "video": "v=eAgqJnO3kr8__#00-36-00_00-42-00_label_A.mp4",
+          "task": "atomic_actions"
+        },
+        {
+          "line": 44918,
+          "id": 44971,
+          "video": "v=eAgqJnO3kr8__#00-36-00_00-42-00_label_A.mp4",
+          "task": "micro_interactions"
+        },
+        {
+          "line": 45169,
+          "id": 45222,
+          "video": "v=fRRcbRdeJOk__#1_label_A.mp4",
+          "task": "atomic_actions"
+        },
+        {
+          "line": 45170,
+          "id": 45223,
+          "video": "v=fRRcbRdeJOk__#1_label_A.mp4",
+          "task": "micro_interactions"
+        },
+        {
+          "line": 45322,
+          "id": 45375,
+          "video": "v=fkps18H3SXY__#01-12-00_01-18-00_label_A.mp4",
+          "task": "atomic_actions"
+        },
+        {
+          "line": 45323,
+          "id": 45376,
+          "video": "v=fkps18H3SXY__#01-12-00_01-18-00_label_A.mp4",
+          "task": "micro_interactions"
+        },
+        {
+          "line": 45439,
+          "id": 45492,
+          "video": "v=fkps18H3SXY__#02-30-00_02-36-00_label_A.mp4",
+          "task": "atomic_actions"
+        },
+        {
+          "line": 45440,
+          "id": 45493,
+          "video": "v=fkps18H3SXY__#02-30-00_02-36-00_label_A.mp4",
+          "task": "micro_interactions"
+        },
+        {
+          "line": 46186,
+          "id": 46239,
+          "video": "v=js0WkJJ5Lc0__#1_label_A.mp4",
+          "task": "atomic_actions"
+        },
+        {
+          "line": 46187,
+          "id": 46240,
+          "video": "v=js0WkJJ5Lc0__#1_label_A.mp4",
+          "task": "micro_interactions"
+        },
+        {
+          "line": 47761,
+          "id": 47814,
+          "video": "v=usAvzbDq6-c__#00-00-00_00-03-00_label_A.mp4",
+          "task": "atomic_actions"
+        },
+        {
+          "line": 47762,
+          "id": 47815,
+          "video": "v=usAvzbDq6-c__#00-00-00_00-03-00_label_A.mp4",
+          "task": "micro_interactions"
+        },
+        {
+          "line": 47770,
+          "id": 47823,
+          "video": "v=usAvzbDq6-c__#00-06-00_00-09-00_label_A.mp4",
+          "task": "atomic_actions"
+        },
+        {
+          "line": 47771,
+          "id": 47824,
+          "video": "v=usAvzbDq6-c__#00-06-00_00-09-00_label_A.mp4",
+          "task": "micro_interactions"
+        },
+        {
+          "line": 47860,
+          "id": 47913,
+          "video": "v=vFPQ_NiDBIU__#00-06-00_00-12-00_label_A.mp4",
+          "task": "atomic_actions"
+        },
+        {
+          "line": 47861,
+          "id": 47914,
+          "video": "v=vFPQ_NiDBIU__#00-06-00_00-12-00_label_A.mp4",
+          "task": "micro_interactions"
+        },
+        {
+          "line": 47977,
+          "id": 48030,
+          "video": "v=vFPQ_NiDBIU__#01-36-00_01-42-00_label_A.mp4",
+          "task": "atomic_actions"
+        },
+        {
+          "line": 47978,
+          "id": 48031,
+          "video": "v=vFPQ_NiDBIU__#01-36-00_01-42-00_label_A.mp4",
+          "task": "micro_interactions"
+        },
+        {
+          "line": 48490,
+          "id": 48543,
+          "video": "v=xQHgnSWizWE__#00-06-00_00-09-00_label_A.mp4",
+          "task": "atomic_actions"
+        },
+        {
+          "line": 48491,
+          "id": 48544,
+          "video": "v=xQHgnSWizWE__#00-06-00_00-09-00_label_A.mp4",
+          "task": "micro_interactions"
+        }
+      ]
+    },
+    "test": {
+      "count": 2,
+      "records": [
+        {
+          "line": 9421,
+          "id": 9447,
+          "video": "v=yviKz5J-pEA__#1_label_A.mp4",
+          "task": "atomic_actions"
+        },
+        {
+          "line": 9422,
+          "id": 9448,
+          "video": "v=yviKz5J-pEA__#1_label_A.mp4",
+          "task": "micro_interactions"
+        }
+      ]
+    }
+  }
+}

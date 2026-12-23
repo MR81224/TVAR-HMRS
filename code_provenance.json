@@ -1,0 +1,19 @@
+{
+  "scripts/hmrs.py": {
+    "source": "TVAR/HMRS/hierarchical_frame_sampler_new.py",
+    "source_sha256": "c7afdbbe5e37d8febf49bdb98c56cebf44826eeacfff3203f8073f74dc5442f5",
+    "changes": [
+      "Portable prompt paths and CLI naming",
+      "Correct informational InternVL2 token counts after spatial downsampling and tile packing",
+      "Validate empty videos, empty dictionaries and invalid sampler settings",
+      "Remove inaccurate probability / uniform-tie-fallback descriptions; ranking and score calculations unchanged"
+    ]
+  },
+  "scripts/model_backend.py": {
+    "source": "TVAR/New Dataset TVAR-210k from scratch Final files/Models benchmarking/video_inference_finetuned_final.py",
+    "source_sha256": "4c8a526b5db7c54b2e51b588d7ec07dcec96a2d2968c22a9524198c166d513a1",
+    "changes": [
+      "Extracted working VLLMEngine wrapper, removing machine-specific experiment configuration"
+    ]
+  }
+}

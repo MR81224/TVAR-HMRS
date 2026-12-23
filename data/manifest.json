@@ -1,0 +1,61 @@
+{
+  "name": "ViRAT",
+  "legacy_source_name": "TVAR / TVAR-210k",
+  "splits": {
+    "train": {
+      "archive": "train.jsonl.gz",
+      "original_filename": "output_New_Train_Set.jsonl",
+      "uncompressed_bytes": 124055897,
+      "uncompressed_sha256": "eb32fa5007a81e04d2ab6db39f04841aff97e6d7c0f65974eb931594b026d9a9",
+      "archive_bytes": 5334315,
+      "qa_pairs": 48987,
+      "videos": 5443,
+      "tasks": {
+        "classification": 5443,
+        "timestamp": 5443,
+        "cause": 5443,
+        "main_action": 5443,
+        "immediate_result": 5443,
+        "long_term_implication": 5443,
+        "atomic_actions": 5443,
+        "micro_interactions": 5443,
+        "composite_action": 5443
+      },
+      "groups": {
+        "Anomaly_Detection_and_Understanding": 10886,
+        "Temporal_reasoning": 21772,
+        "Part_whole": 16329
+      },
+      "empty_reference_answers": 52
+    },
+    "test": {
+      "archive": "test.jsonl.gz",
+      "original_filename": "output_New_Test_Set.jsonl",
+      "uncompressed_bytes": 23950611,
+      "uncompressed_sha256": "b1e854c0c93b4855f940e5f83253a1318317829acbc3b9af1c1ca9a9576d527a",
+      "archive_bytes": 1040200,
+      "qa_pairs": 9459,
+      "videos": 1051,
+      "tasks": {
+        "classification": 1051,
+        "timestamp": 1051,
+        "cause": 1051,
+        "main_action": 1051,
+        "immediate_result": 1051,
+        "long_term_implication": 1051,
+        "atomic_actions": 1051,
+        "micro_interactions": 1051,
+        "composite_action": 1051
+      },
+      "groups": {
+        "Anomaly_Detection_and_Understanding": 2102,
+        "Temporal_reasoning": 4204,
+        "Part_whole": 3153
+      },
+      "empty_reference_answers": 2
+    }
+  },
+  "total_videos": 6494,
+  "total_qa_pairs": 58446,
+  "train_test_video_overlap": 0
+}

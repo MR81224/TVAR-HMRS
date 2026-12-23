@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "Please cite the accompanying manuscript when using TVAR-HMRS or ViRAT."
+type: software
+title: "TVAR-HMRS: Temporal Video Anomaly Reasoning with Hierarchical Multi-Resolution Sampling"
+authors:
+  - family-names: "Al Radi"
+    given-names: "Muaz"
+    email: "100059660@ku.ac.ae"
+    affiliation: "Khalifa University of Science and Technology, United Arab Emirates"
+  - family-names: "Javed"
+    given-names: "Sajid"
+    email: "sajid.javed@ku.ac.ae"
+    affiliation: "Khalifa University of Science and Technology, United Arab Emirates"
+repository-code: "https://github.com/MR81224/TVAR-HMRS"
+url: "https://github.com/MR81224/TVAR-HMRS"
+version: "0.1.0"

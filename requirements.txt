@@ -1,0 +1,8 @@
+# Sampling and visualization. Use Python 3.10+ and a compatible PyTorch environment.
+numpy
+Pillow
+opencv-python-headless
+torch
+torchvision
+open_clip_torch
+matplotlib
